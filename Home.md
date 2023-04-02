@@ -1,6 +1,7 @@
 Welcome to the tl1_tp3_2023-EnzoPeralta96 wiki!
 
 ¿Que es una wiki y para que sirve?
+
 La wiki es una herramienta de colaboración on-line que permite a los usarios crear, editar y vincular páginas web de manera colaborativa.
 Una Wiki permite a múltiples usuarios trabajar juntos en un conjunto de documentos.
 
